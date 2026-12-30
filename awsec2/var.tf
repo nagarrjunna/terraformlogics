@@ -1,0 +1,6 @@
+variable "myami" {
+  
+}
+variable "mytype" {
+  
+}

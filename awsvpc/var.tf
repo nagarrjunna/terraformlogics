@@ -1,0 +1,3 @@
+variable "mycidr" {
+  type = string
+}
